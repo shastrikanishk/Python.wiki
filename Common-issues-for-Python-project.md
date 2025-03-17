@@ -24,4 +24,6 @@ then you shd be able to see newwly created pyenv file by this cmd -
 C:\Users\Test_Python\venv\Scripts\python.exe
 C:\Users\Test_Python\AppData\Local\Microsoft\WindowsApps\python.exe
 
-
+then copy the newly python.exe file to the project path 
+from - C:\Users\Test_Python\venv\Scripts
+to   - C:\Users\Test_Python\PycharmProjects\Python\venv\Scripts
